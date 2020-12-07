@@ -1,0 +1,1 @@
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.dailymail.co.uk%2Fnews%2Farticle-8360903%2FNew-video-shows-George-Floyd-dragged-car.html&psig=AOvVaw1isT_Yp_86nthEu3YRp4gf&ust=1607411782871000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCMjwidSpu-0CFQAAAAAdAAAAABAP)
