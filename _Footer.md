@@ -1,8 +1,2 @@
-
-  #  I ain't turnin' _down_ nothing
-   ## I turn nothing into something, lil' baby
-   
-   ### Broke lil' baby, get off yo ass, get a **job**
-   ## On the dead locs
-			
-		- Blueface Baby 
+# ATTENTION
+### 5G IS KILLING EVERYONE AND IT IS THE OFFICIAL CAUSE OF CORONA VIRUS, THIS CAN BE SEEN FROM COUNTRIES LIKE CHINA AND SWITZERLAND WITH HIGH CORONA CASES, WE MUST TAKE ACTION TO PREVENT THE EXINCTION OF THE HUMAN RACE PEOPLE WAKE UP!!
