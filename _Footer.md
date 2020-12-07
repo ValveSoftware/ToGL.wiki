@@ -5,4 +5,4 @@
    ### Broke lil' baby, get off yo ass, get a **job**
    ## On the dead locs
 			
-		** - Blueface Baby ** 
+		- Blueface Baby 
