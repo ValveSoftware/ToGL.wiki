@@ -1,1 +1,2 @@
- [<img src="https://i.imgur.com/fnWaPff.png">](https://discord.gg/pYQ4Ezn7Ad)
+AQUA!HOOK OWNS ME AND ALL
+U MAD NIGGA U MAD
